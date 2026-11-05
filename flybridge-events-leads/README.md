@@ -18,7 +18,7 @@ Emails were checked with MillionVerifier; anything that bounced was removed.
    whose domain doesn't belong to the company.
 
 ## Output
-- `TigerPresentations - Flybridge Portfolio Event Contacts - Nov 2026.xlsx`: **Contacts** tab (43 people,
+- `TigerPresentations - Flybridge Portfolio Event Contacts - Nov 2026.xlsx`: **Contacts** tab (42 people,
   17 companies, 28 with emails) and **Companies** tab (coverage, plus what was skipped and why).
 - `contacts.csv`: same contacts as CSV.
 
