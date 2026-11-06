@@ -28,3 +28,12 @@ Morrow, Pitz, Tize, Milliray, Lumient, Lyra Space, Lumeria Labs (too new to show
 ## Re-running
 Scripts in `scripts/` read `MOLTSETS_API_KEY` / `GETLEADS_API_KEY` from the environment.
 MoltSets search records share a 5-hour pool across the team account; check `get_account` first.
+
+## Loaded into Woodpecker (Nov 6, 2026)
+Miles confirmed these go into Tiger's existing campaign, even if they wait in the queue.
+- Campaign: "Eric – Apple card tradeshow 4 – new mktg list (Oct 30)" (id 2498174), tag `#flybridge-nov2026`.
+- Copy check: the copy only uses `{{FIRST_NAME}}` and makes no claim about the recipient (trade shows are
+  phrased as "if you have trade shows coming up" / "other teams"), so it fits everyone on the list.
+- Loaded 25. Not loaded: Sarah Josief (already in Tiger's account since Oct 30), Don Soffer (added the same day to
+  campaign 2498111 by another fill, so he was removed from 2498174 to avoid a duplicate send), Anurag Choudhary
+  (India; Tiger's list is US), and the 14 LinkedIn-only contacts.
