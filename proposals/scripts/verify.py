@@ -7,7 +7,7 @@ def v(e):
     if e in cache: return e, cache[e]
     s, d = findymail("/api/verify", {"email": e})
     return e, (bool(d.get("verified")) if s == 200 and isinstance(d, dict) and "verified" in d else None)
-for k in ("darren", "interval", "todd"):
+for k in (sys.argv[1:] or ["darren", "interval", "todd"]):
     cands = json.load(open(f"{k}_candidates.json"))
     ems = sorted({c["email_found"] for c in cands if c.get("email_found")})
     with ThreadPoolExecutor(5) as ex:
