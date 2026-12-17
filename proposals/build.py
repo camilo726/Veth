@@ -840,10 +840,10 @@ ZOE = {'title': 'Testing Partners proposal, Veth Group',
          ['Inboxes, domains, data', 'Billed extra', 'Included'],
          ['Copy', 'Templates', 'Written for your buyers, with your approval']],
  'steps': [['Mid Jan', 'Your board meeting', 'You present the plan. Any questions before then go to Camilo, with Ally copied.'],
-           ['Feb 1', 'Follow-up call', '9:30 AM Eastern with Camilo and Ally: where you landed after your board meeting, any open questions, and which option to start with.'],
+           ['Feb 1', 'Follow-up call', "9:30 AM Eastern with Camilo and Ally: your board's feedback, any questions, and which option you'd like to start with."],
            ['Feb on',
             'Build and launch',
-            'List checked against your clients, copy written for your approval, inboxes warmed. First emails go out about two weeks after you sign on.']],
+            'If you decide to move forward, we check the list against your clients, write the copy for your approval and warm the inboxes. First emails go out about two weeks after you sign.']],
  'close': ['See you on February 1.',
            "Monday at 9:30 AM Eastern with Camilo and Ally. Any questions before your board meeting, just reply to Camilo's email."]}
 
